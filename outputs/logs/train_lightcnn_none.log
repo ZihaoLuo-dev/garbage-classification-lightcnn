@@ -1,0 +1,31 @@
+Using device: mps
+Classes: ['battery', 'biological', 'brown-glass', 'cardboard', 'clothes', 'green-glass', 'metal', 'paper', 'plastic', 'shoes', 'trash', 'white-glass']
+Epoch 01 | train loss 1.4747 acc 0.5251 | val loss 1.6365 acc 0.4751
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 02 | train loss 1.2759 acc 0.5897 | val loss 1.4804 acc 0.5301
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 03 | train loss 1.1864 acc 0.6142 | val loss 1.3265 acc 0.5650
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 04 | train loss 1.1078 acc 0.6387 | val loss 1.0553 acc 0.6434
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 05 | train loss 1.0558 acc 0.6505 | val loss 1.1115 acc 0.6181
+Epoch 06 | train loss 1.0149 acc 0.6713 | val loss 1.1150 acc 0.6311
+Epoch 07 | train loss 0.9767 acc 0.6780 | val loss 2.2513 acc 0.4680
+Epoch 08 | train loss 0.9488 acc 0.6876 | val loss 0.9694 acc 0.6803
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 09 | train loss 0.9054 acc 0.7013 | val loss 1.7233 acc 0.5055
+Epoch 10 | train loss 0.8858 acc 0.7109 | val loss 1.0519 acc 0.6576
+Epoch 11 | train loss 0.8583 acc 0.7204 | val loss 1.0016 acc 0.6641
+Epoch 12 | train loss 0.8276 acc 0.7300 | val loss 0.8763 acc 0.7107
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 13 | train loss 0.8057 acc 0.7320 | val loss 0.8713 acc 0.7275
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 14 | train loss 0.7857 acc 0.7423 | val loss 0.9278 acc 0.6939
+Epoch 15 | train loss 0.7586 acc 0.7487 | val loss 0.9368 acc 0.6971
+Epoch 16 | train loss 0.7365 acc 0.7574 | val loss 1.1133 acc 0.6414
+Epoch 17 | train loss 0.7278 acc 0.7611 | val loss 1.2415 acc 0.6097
+Epoch 18 | train loss 0.7066 acc 0.7667 | val loss 0.8337 acc 0.7489
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_none.pth
+Epoch 19 | train loss 0.6887 acc 0.7740 | val loss 0.8689 acc 0.7146
+Epoch 20 | train loss 0.6615 acc 0.7820 | val loss 0.9741 acc 0.7094
+Best val acc: 0.74886731392068

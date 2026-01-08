@@ -1,0 +1,22 @@
+seed: 42
+
+data:
+  raw_dir: "data/raw/garbage_classification"
+  processed_dir: "data/processed/garbage"
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+
+train:
+  img_size: 224
+  batch_size: 32
+  num_workers: 2
+  epochs: 20
+  lr: 0.001
+
+model: "light_cnn"
+
+augment:
+  mode: "strong"
+

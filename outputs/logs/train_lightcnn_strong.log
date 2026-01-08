@@ -1,0 +1,30 @@
+Using device: mps
+Classes: ['battery', 'biological', 'brown-glass', 'cardboard', 'clothes', 'green-glass', 'metal', 'paper', 'plastic', 'shoes', 'trash', 'white-glass']
+Epoch 01 | train loss 1.5885 acc 0.4869 | val loss 2.3327 acc 0.3773
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 02 | train loss 1.4159 acc 0.5357 | val loss 1.2857 acc 0.5819
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 03 | train loss 1.3535 acc 0.5569 | val loss 1.3145 acc 0.5657
+Epoch 04 | train loss 1.2846 acc 0.5754 | val loss 1.4169 acc 0.5074
+Epoch 05 | train loss 1.2406 acc 0.5876 | val loss 1.1879 acc 0.6058
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 06 | train loss 1.2022 acc 0.6014 | val loss 1.2469 acc 0.5780
+Epoch 07 | train loss 1.1763 acc 0.6094 | val loss 1.2301 acc 0.5916
+Epoch 08 | train loss 1.1436 acc 0.6240 | val loss 1.1509 acc 0.6006
+Epoch 09 | train loss 1.1110 acc 0.6302 | val loss 1.0120 acc 0.6485
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 10 | train loss 1.1003 acc 0.6341 | val loss 1.0964 acc 0.6434
+Epoch 11 | train loss 1.0767 acc 0.6432 | val loss 0.9648 acc 0.6803
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 12 | train loss 1.0448 acc 0.6532 | val loss 1.0068 acc 0.6712
+Epoch 13 | train loss 1.0217 acc 0.6641 | val loss 1.2915 acc 0.5650
+Epoch 14 | train loss 1.0035 acc 0.6698 | val loss 0.9999 acc 0.6738
+Epoch 15 | train loss 0.9887 acc 0.6767 | val loss 0.9647 acc 0.6589
+Epoch 16 | train loss 0.9593 acc 0.6871 | val loss 1.0000 acc 0.6583
+Epoch 17 | train loss 0.9555 acc 0.6836 | val loss 1.0040 acc 0.6738
+Epoch 18 | train loss 0.9367 acc 0.6910 | val loss 0.9066 acc 0.6958
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 19 | train loss 0.9160 acc 0.6974 | val loss 0.8658 acc 0.7126
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_strong.pth
+Epoch 20 | train loss 0.8961 acc 0.7040 | val loss 0.9867 acc 0.6641
+Best val acc: 0.7126213592281233

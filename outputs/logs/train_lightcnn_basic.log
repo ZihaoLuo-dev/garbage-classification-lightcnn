@@ -1,0 +1,32 @@
+Using device: mps
+Classes: ['battery', 'biological', 'brown-glass', 'cardboard', 'clothes', 'green-glass', 'metal', 'paper', 'plastic', 'shoes', 'trash', 'white-glass']
+Epoch 01 | train loss 1.4798 acc 0.5277 | val loss 3.9709 acc 0.2019
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 02 | train loss 1.2866 acc 0.5855 | val loss 1.5894 acc 0.4977
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 03 | train loss 1.2073 acc 0.6075 | val loss 1.5407 acc 0.5074
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 04 | train loss 1.1323 acc 0.6301 | val loss 1.1026 acc 0.6214
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 05 | train loss 1.0868 acc 0.6396 | val loss 1.0791 acc 0.6466
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 06 | train loss 1.0420 acc 0.6626 | val loss 1.3956 acc 0.5689
+Epoch 07 | train loss 1.0129 acc 0.6684 | val loss 1.5853 acc 0.5074
+Epoch 08 | train loss 0.9838 acc 0.6756 | val loss 1.0318 acc 0.6440
+Epoch 09 | train loss 0.9491 acc 0.6835 | val loss 0.9675 acc 0.6828
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 10 | train loss 0.9290 acc 0.6922 | val loss 2.0566 acc 0.4997
+Epoch 11 | train loss 0.9075 acc 0.6997 | val loss 0.9918 acc 0.6641
+Epoch 12 | train loss 0.8794 acc 0.7105 | val loss 0.9154 acc 0.7023
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 13 | train loss 0.8509 acc 0.7170 | val loss 0.8736 acc 0.7210
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 14 | train loss 0.8392 acc 0.7248 | val loss 0.9040 acc 0.7042
+Epoch 15 | train loss 0.8088 acc 0.7306 | val loss 0.8480 acc 0.7126
+Epoch 16 | train loss 0.7875 acc 0.7412 | val loss 0.8262 acc 0.7107
+Epoch 17 | train loss 0.7837 acc 0.7380 | val loss 0.8813 acc 0.7087
+Epoch 18 | train loss 0.7597 acc 0.7463 | val loss 0.8641 acc 0.7120
+Epoch 19 | train loss 0.7462 acc 0.7539 | val loss 0.8326 acc 0.7243
+Saved best checkpoint: outputs/checkpoints/best_light_cnn_basic.pth
+Epoch 20 | train loss 0.7243 acc 0.7572 | val loss 0.8929 acc 0.6990
+Best val acc: 0.7242718447180627
